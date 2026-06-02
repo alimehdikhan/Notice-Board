@@ -54,8 +54,8 @@ A full-stack CRUD Notice Board application built with **Next.js (Pages Router)**
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/notice-board.git
-   cd notice-board
+   git clone https://github.com/alimehdikhan/Notice-Board.git
+   cd Notice-Board
    ```
 
 2. **Install dependencies**
