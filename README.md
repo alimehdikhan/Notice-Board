@@ -12,7 +12,7 @@ A full-stack CRUD Notice Board application built with **Next.js (Pages Router)**
 
 ## 🚀 Live Demo
 
-**Vercel**: [View Live App](#) _(update with your Vercel URL)_
+**Vercel**: [https://notice-board-theta.vercel.app/](https://notice-board-theta.vercel.app/)
 
 ---
 
